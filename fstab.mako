@@ -4,3 +4,4 @@
 # specify MF_CHECK, and must come before any filesystems that do specify MF_CHECK
 
 /dev/block/platform/msm_sdcc.1/by-name/system       /system         ext4    ro,barrier=1                                                                   wait,first_stage_mount
+/dev/block/platform/msm_sdcc.1/by-name/vendor       /vendor         ext4    ro,barrier=1                                                                   wait,first_stage_mount
